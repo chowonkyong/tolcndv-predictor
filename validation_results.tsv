@@ -1,0 +1,15 @@
+evaluation	cohort	method	split	balanced_accuracy	note
+manuscript_v7_table4	C1-C9 n=571	kmer_centroid	random	0.9605	cluster classification
+manuscript_v7_table4	C1-C9 n=571	kmer_centroid	subcluster	0.8430	cluster classification
+manuscript_v7_table4	C1-C9 n=516	kmer_centroid	country	0.3497	country-general classification is weak
+manuscript_v7_table4	C1-C9 n=571	kmer_centroid	batch_proxy	0.8575	accession-prefix proxy
+manuscript_v7_table4	C1-C9 n=92	kmer_centroid	period_holdout	1.0000	train <=2021 test >2021
+manuscript_v7_table4	C1-C9 n=571	nn_identity	random	0.9883	cluster classification
+manuscript_v7_table4	C1-C9 n=571	nn_identity	subcluster	0.8724	cluster classification
+manuscript_v7_table4	C1-C9 n=516	nn_identity	country	0.4815	country-general classification is weak
+manuscript_v7_table4	C1-C9 n=571	nn_identity	batch_proxy	0.8873	accession-prefix proxy
+manuscript_v7_table4	C1-C9 n=92	nn_identity	period_holdout	1.0000	train <=2021 test >2021
+earlier_results_json	C1-C8 n=561	kmer_centroid	identity_cluster_scheme	0.9308	retained confusion panel only; do not mix with C1-C9
+earlier_results_json	C1-C8 n=561	kmer_centroid	country_scheme	0.7368	superseded by manuscript v7 country split 0.3497 for reporting
+internal_sanity_20261226	C1-C9 n=571	kmer_centroid	leave_one_out	0.9675	accuracy 562/571; optimistic because near-duplicates remain in training; not group-external validation
+internal_sanity_20261226	DNA-A 393 / DNA-B 364	component_centroid	split_half	1.0000	DNA-A 393/393 and DNA-B 364/364 correct; min margin 0.126
