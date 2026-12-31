@@ -13,6 +13,7 @@ They do not state host range, symptoms or virulence.
 Expanded 2026-12-31 from the 2026-12-26 package: reference genomes as split
 text files (no binary archive), completeness check, country similarity,
 nearest references with year, updated validation values (manuscript v12).
+DNA-B nearest references added the same day.
 
 ## Run locally
 
@@ -37,7 +38,12 @@ example selector (C1, C2, C5 and a DNA-B example).
 - DNA-A/DNA-B component check against separate centroids (785 DNA-A,
   728 DNA-B). DNA-B-like sequences are reported as DNA-B and receive **no**
   DNA-A cluster label, because the two components are separate molecules
-  that recombine and reassort.
+  that recombine and reassort. For a DNA-B-like sequence the app shows the
+  five nearest DNA-B reference genomes (accession, country, host, year)
+  with rotation-aware ungapped identity, plus a DNA-B completeness check
+  (full-length DNA-B about 2,693 nt, cohort median). DNA-B has no cluster
+  labels in this model; nearest references describe archive similarity of
+  the DNA-B sequence only and do not identify a paired DNA-A.
 - Major-cluster assignment with centroid cosine, margin and runner-up.
   If the nearest reference belongs to a minor cluster (C10-C89) at 97% or
   higher identity, the app says so and marks the major-cluster label as a
@@ -70,6 +76,9 @@ the hardest split and no embedding method beat the centroid baseline.
 - `reference_genomes_1.fasta` ... `reference_genomes_3.fasta`
   785 cohort DNA-A genomes, split text files (each under 1.1 MB)
 - `reference_metadata.tsv` accession, cluster, country, host, year
+- `reference_dna_b_1.fasta`, `reference_dna_b_2.fasta`
+  728 cohort DNA-B genomes, split text files (each under 1.1 MB)
+- `reference_dna_b_metadata.tsv` accession, country, host, year, length
 - `examples/example_sequences.fasta`, `tests/test_predictor.py`
 
 ## Tests

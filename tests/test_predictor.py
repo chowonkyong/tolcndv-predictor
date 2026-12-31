@@ -12,9 +12,18 @@ def test_examples():
         assert r["nearest_references"][0]["identity_pct"] == 100.0
 
 def test_dna_b():
-    r = predict(MODEL["examples"]["DNA-B"]["sequence"])
+    ex = MODEL["examples"]["DNA-B"]
+    r = predict(ex["sequence"])
     assert r["component"] == "DNA-B-like"
     assert r["prediction"] is None
+    near = r["nearest_dna_b_references"]
+    assert len(near) == 5
+    assert near[0]["accession"] == ex["accession"]
+    assert near[0]["identity_pct"] == 100.0
+    assert all(set(n) == {"accession", "country", "host", "year",
+                          "kmer_cosine", "identity_pct"} for n in near)
+    assert r["completeness"]["expected_full_length_nt"] == 2693
+    assert r["completeness"]["verdict"].startswith("complete-length")
 
 def test_rotation_and_rc():
     s = MODEL["examples"]["C1"]["sequence"]

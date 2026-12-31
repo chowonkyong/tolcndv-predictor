@@ -4,7 +4,8 @@ Canonical 6-mer centroid model. Cluster labels (C1-C9) are sequence-derived
 identity clusters (97% identity) from 571 of the 785 DNA-A genomes in the
 verified cohort; they are not phenotypes, host ranges or virulence classes.
 DNA-B-like sequences are detected against a separate 728-genome DNA-B
-centroid and are not given a DNA-A cluster label. Host output is an
+centroid, are not given a DNA-A cluster label, and are reported with
+their five nearest DNA-B reference genomes. Host output is an
 auxiliary archive-similarity score only.
 """
 import csv, gzip, json, math, os
@@ -148,19 +149,65 @@ def nearest(s, top=5):
     out.sort(key=lambda r: (-r["identity_pct"], -r["kmer_cosine"]))
     return out[:top]
 
-def completeness(s):
-    """Length-based completeness check against full-length DNA-A (~2,739 nt).
+_B_REFS = None
+_B_VECS = None
+def dna_b_references():
+    """728 DNA-B cohort genomes from split text fasta files."""
+    global _B_REFS, _B_VECS
+    if _B_REFS is None:
+        meta = {}
+        with open(os.path.join(BASE, "reference_dna_b_metadata.tsv")) as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                meta[row["accession"]] = row
+        _B_REFS = []; name = None; buf = []
+        parts = sorted(fn for fn in os.listdir(BASE)
+                       if fn.startswith("reference_dna_b_") and fn.endswith(".fasta"))
+        for fn in parts:
+            with open(os.path.join(BASE, fn)) as f:
+                for line in f:
+                    line = line.strip()
+                    if line.startswith(">"):
+                        if name:
+                            _B_REFS.append((name, "".join(buf)))
+                        name, buf = line[1:].split("|")[0], []
+                    else:
+                        buf.append(line)
+        if name:
+            _B_REFS.append((name, "".join(buf)))
+        _B_REFS = [(acc, seq, meta.get(acc, {})) for acc, seq in _B_REFS]
+        _B_VECS = [feats(seq) for _, seq, _ in _B_REFS]
+    return _B_REFS
+
+def nearest_dna_b(s, top=5):
+    """Five nearest DNA-B references by rotation-aware ungapped identity.
+    DNA-B has no cluster labels in this model; none are reported."""
+    dna_b_references(); v = feats(s)
+    scored = sorted(((sum(a * b for a, b in zip(v, rv)), acc, seq, m)
+                     for (acc, seq, m), rv in zip(_B_REFS, _B_VECS)),
+                    key=lambda x: -x[0])[:15]
+    out = [{"accession": acc, "country": m.get("country", ""),
+            "host": m.get("host_std", ""), "year": m.get("year", ""),
+            "kmer_cosine": round(cos, 4),
+            "identity_pct": round(100 * _identity_circular(s, seq), 2)}
+           for cos, acc, seq, m in scored]
+    out.sort(key=lambda r: (-r["identity_pct"], -r["kmer_cosine"]))
+    return out[:top]
+
+def completeness(s, component="DNA-A"):
+    """Length-based completeness check against full-length component
+    (DNA-A about 2,739 nt; DNA-B about 2,693 nt, cohort median).
     Circular genome: no start/stop codon check."""
     n = len(s); amb = s.count("N")
-    if 2600 <= n <= 2900:
-        verdict = "complete-length component (DNA-A about 2,739 nt)"
+    expected = 2693 if component == "DNA-B" else 2739
+    if 2500 <= n <= 2900:
+        verdict = f"complete-length component ({component} about {expected:,} nt)"
     elif n > 2900:
-        verdict = "longer than DNA-A; check for concatemer or contamination"
+        verdict = f"longer than {component}; check for concatemer or contamination"
     elif n >= 1000:
-        verdict = "fragment; cluster assignment provisional"
+        verdict = "fragment; assignment provisional"
     else:
-        verdict = "short fragment; cluster assignment provisional"
-    return {"length": n, "expected_full_length_nt": 2739,
+        verdict = "short fragment; assignment provisional"
+    return {"length": n, "expected_full_length_nt": expected,
             "ambiguous_bases": amb, "verdict": verdict}
 
 def country_similarity(s, top=5, min_n=3):
@@ -194,12 +241,16 @@ def predict(text):
          "component_cosine": {k: round(v, 4) for k, v in comp.items()},
          "component_margin": round(comp_margin, 4)}
     if comp_margin < -0.02:
+        r["completeness"] = completeness(s, component="DNA-B")
         r.update({"component": "DNA-B-like", "prediction": None,
+                  "nearest_dna_b_references": nearest_dna_b(s),
                   "guidance": "This sequence matches the ToLCNDV DNA-B centroid "
                   "(728-genome separate cohort), not DNA-A. No DNA-A cluster label is "
                   "given. DNA-A and DNA-B are separate molecules that recombine and "
                   "reassort; a DNA-B sequence alone does not identify the paired DNA-A "
-                  "cluster. Submit the DNA-A component for cluster assignment."})
+                  "cluster. Submit the DNA-A component for cluster assignment. "
+                  "The nearest DNA-B references below describe archive similarity "
+                  "of this DNA-B sequence only."})
         return r
     r["component"] = "DNA-A-like" if comp_margin > 0.02 else "ambiguous component"
     cs = scores(s, MODEL["cluster_centroids"])

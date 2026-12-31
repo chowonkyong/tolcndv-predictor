@@ -14,7 +14,8 @@ st.markdown(
     "Training cohort: 785 verified DNA-A genomes forming 89 clusters at 97% identity; "
     "classification uses the nine major clusters (n = 571). Cluster labels are "
     "**sequence-derived, not phenotypes**. DNA-B sequences are detected and reported "
-    "separately, without a DNA-A cluster label. Host scores are auxiliary "
+    "separately, without a DNA-A cluster label, with their five nearest DNA-B "
+    "reference genomes. Host scores are auxiliary "
     "archive-similarity values only.")
 with st.sidebar:
     st.header("About")
@@ -57,6 +58,15 @@ if st.button("Predict cluster", type="primary") and text.strip():
             c1.metric("Length", f"{r['length']:,} nt")
             c2.metric("DNA-A cosine", f"{r['component_cosine']['DNA-A']:.3f}")
             c3.metric("DNA-B cosine", f"{r['component_cosine']['DNA-B']:.3f}")
+            st.markdown("**Nearest DNA-B references (rotation-aware ungapped "
+                        "identity)**")
+            st.dataframe(r["nearest_dna_b_references"], hide_index=True,
+                         width="stretch")
+            comp = r["completeness"]
+            st.markdown(f"**Completeness check:** {comp['verdict']} "
+                        f"({comp['length']:,} nt; full-length DNA-B about "
+                        f"{comp['expected_full_length_nt']:,} nt; "
+                        f"{comp['ambiguous_bases']} ambiguous bases).")
             st.divider(); continue
         st.subheader(f"{r['name']} -> cluster {r['prediction']} ({r['component']})")
         c1, c2, c3, c4 = st.columns(4)
@@ -114,7 +124,8 @@ if st.button("Predict cluster", type="primary") and text.strip():
         w.writerow(["name", "length", "component", "prediction", "margin",
                     "runner_up", "nearest_accession", "nearest_identity_pct"])
         for r in rows:
-            near = r.get("nearest_references", [{}])[0]
+            near = (r.get("nearest_references")
+                    or r.get("nearest_dna_b_references") or [{}])[0]
             w.writerow([r["name"], r["length"], r["component"], r.get("prediction") or "",
                         r.get("margin", ""), r.get("runner_up", ""),
                         near.get("accession", ""), near.get("identity_pct", "")])
