@@ -22,10 +22,10 @@ with st.sidebar:
         "**How it works.** Canonical 6-mer profile compared with one centroid per "
         "major cluster, plus DNA-A/DNA-B component centroids (785 DNA-A, 728 DNA-B). "
         "No alignment or deep-learning weights are needed at run time.\n\n"
-        "**Validation (manuscript v7, C1-C9).** Centroid balanced accuracy: random "
-        "0.9605, subcluster 0.8430, country holdout 0.3497, batch proxy 0.8575, "
-        "period holdout 1.0000. Country-general classification is weak; treat labels "
-        "for genomes from unsampled countries with caution.\n\n"
+        "**Validation (manuscript v12, C1-C9, deterministic group splits).** "
+        "Centroid balanced accuracy: subcluster 0.8421, country holdout 0.5966, "
+        "batch proxy 0.9448. Country is the hardest split; treat labels for "
+        "genomes from unsampled countries with caution.\n\n"
         "**Primer check** is *in silico* only. Pair P1 covered 781/785 cohort genomes "
         "within one mismatch; this is not diagnostic sensitivity or specificity.")
     st.markdown("**Major cluster counts**\n\n" + "\n".join(
@@ -82,6 +82,13 @@ if st.button("Predict cluster", type="primary") and text.strip():
                      hide_index=True, width="stretch")
         st.markdown("**Nearest DNA-A references (rotation-aware ungapped identity)**")
         st.dataframe(r["nearest_references"], hide_index=True, width="stretch")
+        comp = r["completeness"]
+        st.markdown(f"**Completeness check:** {comp['verdict']} "
+                    f"({comp['length']:,} nt; full-length DNA-A about "
+                    f"{comp['expected_full_length_nt']:,} nt; "
+                    f"{comp['ambiguous_bases']} ambiguous bases).")
+        st.markdown("**Country similarity (archive similarity only, not origin)**")
+        st.dataframe(r["country_similarity"], hide_index=True, width="stretch")
         p = r["primer_p1"]
         st.markdown(
             f"**Primer pair P1 check (in silico):** forward "

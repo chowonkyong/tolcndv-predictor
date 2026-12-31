@@ -39,7 +39,17 @@ def test_multi():
     assert len(res) == 4
     assert [r.get("prediction") for r in res] == ["C1", "C2", "C5", None]
 
+def test_expanded():
+    r = predict(MODEL["examples"]["C1"]["sequence"])
+    assert r["completeness"]["verdict"].startswith("complete-length")
+    assert len(r["nearest_references"]) == 5
+    assert "year" in r["nearest_references"][0]
+    assert len(r["country_similarity"]) == 5
+    assert all(c["cohort_n"] >= 3 for c in r["country_similarity"])
+    frag = predict(MODEL["examples"]["C1"]["sequence"][:800])
+    assert "fragment" in frag["completeness"]["verdict"]
+
 if __name__ == "__main__":
     test_examples(); test_dna_b(); test_rotation_and_rc()
-    test_fragment_and_short(); test_primer(); test_multi()
+    test_fragment_and_short(); test_primer(); test_multi(); test_expanded()
     print("ALL TESTS PASSED")

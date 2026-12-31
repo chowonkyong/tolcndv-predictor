@@ -80,21 +80,26 @@ def references():
     global _REFS, _VECS
     if _REFS is None:
         meta = {}
-        with open(os.path.join(BASE, "references.tsv")) as f:
+        with open(os.path.join(BASE, "reference_metadata.tsv")) as f:
             for row in csv.DictReader(f, delimiter="\t"):
                 meta[row["accession"]] = row
         _REFS = []; name = None; buf = []
-        with gzip.open(os.path.join(BASE, "references.fasta.gz"), "rt") as f:
-            for line in f:
-                line = line.strip()
-                if line.startswith(">"):
-                    if name:
-                        _REFS.append((name, "".join(buf)))
-                    name, buf = line[1:].split("|")[0], []
-                else:
-                    buf.append(line)
-            if name:
-                _REFS.append((name, "".join(buf)))
+        parts = sorted(fn for fn in os.listdir(BASE)
+                       if fn.startswith("reference_genomes_") and fn.endswith(".fasta"))
+        handles = ([open(os.path.join(BASE, fn)) for fn in parts] if parts
+                   else [gzip.open(os.path.join(BASE, "references.fasta.gz"), "rt")])
+        for fh in handles:
+            with fh as f:
+                for line in f:
+                    line = line.strip()
+                    if line.startswith(">"):
+                        if name:
+                            _REFS.append((name, "".join(buf)))
+                        name, buf = line[1:].split("|")[0], []
+                    else:
+                        buf.append(line)
+        if name:
+            _REFS.append((name, "".join(buf)))
         _REFS = [(acc, seq, meta.get(acc, {})) for acc, seq in _REFS]
         _VECS = [feats(seq) for _, seq, _ in _REFS]
     return _REFS
@@ -136,10 +141,47 @@ def nearest(s, top=5):
                     key=lambda x: -x[0])[:15]
     out = [{"accession": acc, "cluster": m.get("cluster", ""),
             "country": m.get("country", ""), "host": m.get("host_std", ""),
+            "year": m.get("year", ""),
             "kmer_cosine": round(cos, 4),
             "identity_pct": round(100 * _identity_circular(s, seq), 2)}
            for cos, acc, seq, m in scored]
     out.sort(key=lambda r: (-r["identity_pct"], -r["kmer_cosine"]))
+    return out[:top]
+
+def completeness(s):
+    """Length-based completeness check against full-length DNA-A (~2,739 nt).
+    Circular genome: no start/stop codon check."""
+    n = len(s); amb = s.count("N")
+    if 2600 <= n <= 2900:
+        verdict = "complete-length component (DNA-A about 2,739 nt)"
+    elif n > 2900:
+        verdict = "longer than DNA-A; check for concatemer or contamination"
+    elif n >= 1000:
+        verdict = "fragment; cluster assignment provisional"
+    else:
+        verdict = "short fragment; cluster assignment provisional"
+    return {"length": n, "expected_full_length_nt": 2739,
+            "ambiguous_bases": amb, "verdict": verdict}
+
+def country_similarity(s, top=5, min_n=3):
+    """Cosine to per-country mean 6-mer profiles of the cohort.
+    Archive similarity only; not evidence of geographic origin."""
+    references(); v = feats(s)
+    groups = {}
+    for (acc, seq, m), rv in zip(_REFS, _VECS):
+        c = (m.get("country") or "").strip()
+        if c and c.lower() not in ("missing", "unknown", "nan"):
+            groups.setdefault(c, []).append(rv)
+    out = []
+    for c, vecs in groups.items():
+        if len(vecs) < min_n:
+            continue
+        mean = [sum(vec[i] for vec in vecs) / len(vecs)
+                for i in range(len(MODEL["kmers"]))]
+        norm = math.sqrt(sum(x * x for x in mean)) or 1.0
+        out.append({"country": c, "cohort_n": len(vecs),
+                    "cosine": round(sum(a * b / norm for a, b in zip(v, mean)), 4)})
+    out.sort(key=lambda r: -r["cosine"])
     return out[:top]
 
 def predict(text):
@@ -148,7 +190,7 @@ def predict(text):
         return {"error": "Sequence too short: at least 200 nt are required.", "length": len(s)}
     comp = scores(s, MODEL["component_centroids"])
     comp_margin = comp["DNA-A"] - comp["DNA-B"]
-    r = {"length": len(s),
+    r = {"length": len(s), "completeness": completeness(s),
          "component_cosine": {k: round(v, 4) for k, v in comp.items()},
          "component_margin": round(comp_margin, 4)}
     if comp_margin < -0.02:
@@ -174,13 +216,14 @@ def predict(text):
                         "fragment, provisional" if len(s) >= 1000
                         else "short fragment, provisional"),
         "nearest_references": near,
+        "country_similarity": country_similarity(s),
         "minor_cluster_note": None,
         "host_auxiliary": {
             "scores": {k: round(v, 4) for k, v in hs.items()},
             "softmax_uncalibrated": {k: round(v, 4) for k, v in softmax(hs).items()},
             "warning": "Archive similarity only. Host signal in this cohort is largely "
-                       "lineage-confounded, and cluster classification collapsed under "
-                       "country holdout (centroid balanced accuracy 0.3497, manuscript v7). "
+                       "lineage-confounded, and cluster classification was weakest under "
+                       "country holdout (centroid balanced accuracy 0.5966, manuscript v12). "
                        "Do not use as host determination."},
         "primer_p1": primer_check(s),
         "label_note": "Cluster labels are sequence-derived identity clusters (97% "

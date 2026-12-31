@@ -1,0 +1,786 @@
+accession	cluster	country	host_std	host_raw	year	length	label_confidence
+PZ158334.1	C5	India	Tomato	Solanum lycopersicum	2023.0	2739	high
+PV754985.2	C2	China	Pepper	Capsicum annuum	2024.0	2739	high
+PZ810069.1	C5	India	Tomato	tomato	2024.0	2740	high
+PZ955175.1	C54	Bangladesh	Nicotiana	Nicotiana tabacum	2026.0	2737	low
+OR921108.2	C4	India	Cucumber/melon	Cucumis sativus	2022.0	2733	high
+PZ594854.1	C38	Ecuador	Solanum spp.	Solanum betaceum	2025.0	2739	high
+PZ621616.1	C2	China	Other	Siraitia grosvenorii	2025.0	2738	high
+PZ471123.1	C17	India	Cucurbit	Luffa acutangula	2023.0	2740	medium
+PZ492949.1	C4	India	Other	pumpkin	2020.0	2739	medium
+PX996129.2	C15	India	Tomato	Solanum lycopersicum	2024.0	2739	medium
+PX996117.2	C15	India	Tomato	Solanum lycopersicum	2024.0	2739	medium
+PZ441524.1	C6	India	Potato	Solanum tuberosum	2025.0	2739	high
+PX996118.2	C39	India	Tomato	Solanum lycopersicum	2024.0	2742	low
+PX741066.1	C6	India	Other	Lagenaria siceraria	2023.0	2739	high
+PZ375488.1	C40	Viet Nam	Other	Chilli	2025.0	2738	low
+PZ285418.1	C2	China	Cucumber/melon	Cucumis melo subsp. agrestis	2025.0	2739	high
+PZ279685.1	C9	Malaysia	Cucumber/melon	Cucumis sativus	2025.0	2738	medium
+PZ555628.1	C2	China	Other	melon	2025.0	2739	high
+PZ555627.1	C2	China	Other	melon	2025.0	2739	high
+PZ096151.1	C2	China	Other	muskmelon	2025.0	2739	high
+PX959677.1	C55	Indonesia	Cucumber/melon	Cucumis melo	2023.0	2739	low
+PX962466.1	C2	China	Missing			2739	high
+PX962465.1	C2	China	Missing			2739	high
+PX675815.1	C2	China	Other	Siraitia grosvenorii	2025.0	2739	high
+PX021751.1	C2	China	Cucumber/melon	Cucumis melo	2024.0	2739	high
+PX527397.1	C2	China	Other	melon	2024.0	2739	high
+PQ857542.1	C2	China	Pepper	Capsicum annuum	2023.0	2739	high
+PV929888.1	C8	India	Cucurbit	Luffa acutangula (ridge gourd)	2024.0	2738	medium
+PX431673.1	C2	China	Cucurbit	Luffa aegyptiaca	2024.0	2739	high
+PX431672.1	C2	China	Cucurbit	Luffa aegyptiaca	2024.0	2739	high
+PX436854.1	C2	China	Other	Abutilon theophrasti	2025.0	2739	high
+PX393133.1	C41	India	Other	Zucchini	2024.0	2738	medium
+PX317643.1	C3	Bangladesh	Potato	Solanum tuberosum	2022.0	2740	high
+PQ113346.1	C2	China	Cucurbit	Luffa sp.	2024.0	2739	high
+PQ113345.1	C2	China	Cucurbit	Luffa sp.	2024.0	2739	high
+PV925745.1	C2	China	Other	melon	2025.0	2739	high
+PV925744.1	C2	China	Other	melon	2025.0	2739	high
+PV925743.1	C56	China	Other	melon	2025.0	2739	high
+PV925742.1	C2	China	Other	melon	2025.0	2739	high
+PV925741.1	C2	China	Other	melon	2025.0	2739	high
+PV925740.1	C2	China	Other	melon	2025.0	2739	high
+PV925739.1	C2	China	Other	melon	2025.0	2739	high
+PV925738.1	C2	China	Other	melon	2025.0	2739	high
+PV925737.1	C2	China	Other	melon	2025.0	2739	high
+PV925736.1	C2	China	Other	melon	2025.0	2739	high
+PV866663.1	C25	Malaysia	Cucumber/melon	Cucumis melo	2025.0	2739	low
+PV783004.1	C2	China	Tomato	tomato	2022.0	2739	high
+PQ356780.1	C2	China	Other	Benincasa hispida		2739	high
+PV239551.1	C2	China	Other	bitter gourd	2025.0	2739	high
+PV259289.1	C2	China	Tomato	tomato	2025.0	2739	high
+PV259288.1	C2	China	Cucurbit	Luffa	2024.0	2740	high
+PV259287.1	C2	China	Tomato	tomato	2024.0	2738	high
+PV259286.1	C2	China	Other	Hairy Gourd	2024.0	2739	high
+PV259285.1	C2	China	Other	melon	2024.0	2739	high
+PV259284.1	C2	China	Other	Cucurbit	2024.0	2739	high
+PV259283.1	C2	China	Other	Pumpkin	2024.0	2739	high
+PV259282.1	C2	China	Cucurbit	Luffa	2024.0	2738	high
+PV259281.1	C2	China	Other	Cucurbit	2024.0	2739	high
+PV259280.1	C2	China	Tomato	tomato	2024.0	2739	high
+PV259279.1	C2	China	Other	Pumpkin	2024.0	2739	high
+PV259278.1	C2	China	Other	Wax gourd	2024.0	2739	high
+PV259277.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV259276.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV259275.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV259274.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV259273.1	C2	China	Other	White melon	2024.0	2739	high
+PV259272.1	C2	China	Other	cucumber	2024.0	2739	high
+PV259271.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV259270.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV259269.1	C2	China	Tomato	tomato	2024.0	2739	high
+PV259268.1	C2	China	Other	Pumpkin	2024.0	2739	high
+PV259267.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV259266.1	C2	China	Cucurbit	Luffa	2024.0	2739	high
+PV083593.1	C2	China	Other	melon	2024.0	2739	high
+PV083591.1	C2	China	Other	cucumber	2024.0	2739	high
+PV031331.1	C57	India	Tomato	tomato	2024.0	2740	high
+OQ727245.1	C2	China	Other	squash	2022.0	2739	high
+OQ727243.1	C2	China	Tomato	tomato	2022.0	2739	high
+OQ727241.1	C2	China	Other	cucumber	2022.0	2739	high
+OQ727239.1	C2	China	Other	gourd	2022.0	2739	high
+OQ727237.1	C2	China	Cucurbit	luffa	2022.0	2739	high
+OQ727235.1	C2	China	Other	squash	2022.0	2739	high
+OQ727232.1	C2	China	Other	white gourd		2739	high
+PQ468836.1	C5	Bangladesh	Tomato	tomato	2022.0	2740	high
+PQ424538.1	C6	India	Other	musk melon	2023.0	2739	low
+PQ374886.1	C2	China	Cucurbit	Luffa sp.	2024.0	2739	high
+OQ514047.1	C8	India	Cucumber/melon	Cucumis sativus	2021.0	2732	medium
+PQ268157.1	C6	India	Cucurbit	Momordica charantia	2022.0	2739	medium
+PP937118.1	C2	China	Bean	Phaseolus vulgaris	2023.0	2739	high
+LC421834.1	C42	Indonesia	Cucumber/melon	Cucumis melo	2016.0	2740	medium
+OR589116.1	C8	India	Other	cucumber	2021.0	2739	medium
+OR589114.1	C8	India	Other	cucumber	2021.0	2739	low
+OR589112.1	C8	India	Other	cucumber	2021.0	2739	medium
+OR589110.1	C26	India	Other	cucumber	2021.0	2739	medium
+OR589108.1	C8	India	Other	cucumber	2021.0	2739	medium
+PP911360.1	C30	India	Other	gherkin	2024.0	2740	low
+PP911359.1	C30	India	Other	gherkin	2024.0	2740	low
+PP935245.1	C22	Sri Lanka	Tomato	tomato	2020.0	2740	low
+PP935244.1	C22	Sri Lanka	Tomato	tomato	2020.0	2740	low
+OR905599.1	C1	Pakistan	Tomato	tomato	2019.0	2739	high
+PP505781.1	C4	India	Other	Coccinia grandis	2023.0	2739	high
+PP530350.1	C43	India	Cucurbit	Luffa aegyptiaca	2023.0	2739	medium
+PP230701.1	C4	India	Soybean	Glycine max cv. JS95-60	2022.0	2739	high
+PP230700.1	C43	India	Soybean	Glycine max cv. JS 20-29	2022.0	2739	high
+OR765859.1	C30	India	Other	white pattypan squash	2021.0	2739	low
+OR765857.1	C44	India	Other	mango	2023.0	2739	low
+OR678737.1	C2	India	Other	watermelon	2020.0	2739	low
+OR678736.1	C58	India	Other	cucumber	2022.0	2739	low
+OR678735.1	C4	India	Other	cucumber	2019.0	2740	high
+OR678734.1	C59	India	Other	Ridge gourd	2021.0	2737	low
+OR678733.1	C8	India	Other	Ridge gourd	2021.0	2739	medium
+OR678732.1	C8	India	Other	Ridge gourd	2020.0	2739	medium
+OR644548.1	C2	China	Other	watermelon	2022.0	2739	high
+OR157979.1	C2	China	Other	melon	2022.0	2739	high
+OQ957166.1	C2	China	Other	Citrullus lanatus	2022.0	2739	high
+OQ957165.1	C2	China	Other	Citrullus lanatus	2022.0	2739	high
+OQ921391.1	C31	India	Other	Chilli		2739	medium
+OQ921390.1	C18	India	Other	Chilli		2740	medium
+OQ921389.1	C60	India	Other	Chilli		2740	low
+OQ921388.1	C6	India	Other	Chilli		2740	low
+OQ921387.1	C45	India	Other	Chilli		2735	medium
+OQ921386.1	C4	India	Other	Chilli		2739	high
+OQ589858.1	C5	India	Other	cucumber	2020.0	2740	high
+OQ290944.1	C19	India	Papaya	Carica papaya	2021.0	2758	medium
+OQ108853.1	C5	India	Other	cucumber	2021.0	2740	high
+OQ108852.1	C61	India	Other	Ivy gourd	2020.0	2739	high
+OQ108851.1	C26	India	Other	snake gourd	2019.0	2739	medium
+OP903115.1	C2	China	Other	melon	2022.0	2721	high
+OP683993.1	C2	China	Other	melon	2022.0	2739	high
+OP585370.1	C2	China	Other	melon	2022.0	2739	high
+OP585369.1	C2	China	Other	melon	2022.0	2739	high
+OQ184746.1	C2	China	Other	melon	2022.0	2739	high
+MZ073372.1	C5	India	Other	bottle gourd	2021.0	2740	high
+OQ190948.1	C2	China	Cucurbit	luffa	2022.0	2739	high
+OQ190947.1	C2	China	Cucurbit	luffa	2022.0	2739	high
+OQ190946.1	C2	China	Other	cucumber	2022.0	2739	high
+OQ190945.1	C2	China	Other	cucumber	2022.0	2739	high
+OQ190944.1	C2	China	Other	cucumber	2022.0	2739	high
+OQ190943.1	C2	China	Other	cucumber	2022.0	2739	high
+OQ190942.1	C2	China	Other	melon	2022.0	2739	high
+OQ190941.1	C2	China	Other	melon	2022.0	2739	high
+OQ190940.1	C2	China	Other	melon	2022.0	2739	high
+OQ190939.1	C2	China	Other	melon	2022.0	2739	high
+MT682358.1	C7	Cambodia	Other	cucumber	2013.0	2739	medium
+MT800828.1	C6	Pakistan	Cucurbit	Cucurbita pepo (zucchini)	2017.0	2739	medium
+MT800827.1	C6	Pakistan	Cucurbit	Cucurbita pepo (zucchini)	2017.0	2739	medium
+MT800826.1	C6	Pakistan	Cucurbit	Cucurbita pepo (zucchini)	2017.0	2739	medium
+MT800825.1	C6	Pakistan	Cucurbit	Cucurbita pepo (zucchini)	2017.0	2739	medium
+OP356207.1	C2	China	Tomato	tomato	2021.0	2739	high
+OM048967.1	C62	India	Other	Whitefly (Bemisia tabaci)	2016.0	2740	high
+OM048966.1	C32	India	Other	Whitefly (Bemisia tabaci)	2016.0	2740	medium
+OM048964.1	C46	India	Other	Whitefly (Bemisia tabaci)	2016.0	2740	medium
+OM048963.1	C47	India	Other	Whitefly (Bemisia tabaci)	2016.0	2737	low
+OM048962.1	C32	India	Other	whitefly (Bemisia tabaci)	2016.0	2740	medium
+OM048949.1	C32	India	Other	Bitter gourd	2018.0	2740	medium
+OM048948.1	C47	India	Other	Bitter gourd	2018.0	2737	low
+OM102564.1	C1	Pakistan	Other	cucumber	2011.0	2739	high
+OM102563.1	C1	Pakistan	Other	chilli	2013.0	2739	high
+OM102562.1	C1	Pakistan	Other	chilli	2013.0	2739	high
+OM102561.1	C2	Pakistan	Other	cucumber	2011.0	2739	medium
+OM102560.1	C2	Pakistan	Other	cucumber	2013.0	2739	medium
+OM102559.1	C2	Pakistan	Solanum spp.	Solanum nigrum	2011.0	2739	high
+OM102558.1	C2	Pakistan	Other	chilli	2012.0	2745	high
+OM102557.1	C2	Pakistan	Other	cucumber	2011.0	2740	high
+OM102556.1	C4	Pakistan	Cucurbit	luffa	2011.0	2739	high
+OM102555.1	C4	Pakistan	Other	cucumber	2012.0	2739	low
+OM102554.1	C4	Pakistan	Cucurbit	luffa	2011.0	2742	high
+OK539861.1	C63	Thailand	Papaya	Carica papaya	2020.0	2738	medium
+MZ209192.1	C44	India	Other	Chilli	2018.0	2739	medium
+MW722781.1	C19	Pakistan	Other	Benincasa fistulosa (Round Gourd)	2019.0	2757	medium
+MZ670759.1	C64	Pakistan	Other	Mentha spicata (Mint)	2018.0	2740	low
+MT912475.1	C33	Malaysia	Other	Oriental melon	2016.0	2739	low
+MW248677.1	C9	Malaysia	Other	bitter gourd	2017.0	2738	low
+MW248675.1	C65	Malaysia	Other	bitter gourd	2017.0	2738	low
+MW248673.1	C9	Malaysia	Other	cucumber	2017.0	2738	low
+MW248671.1	C48	Malaysia	Other	cucumber	2017.0	2730	medium
+MW248669.1	C9	Malaysia	Other	cucumber	2017.0	2736	low
+MW248667.1	C48	Malaysia	Other	cucumber	2017.0	2730	medium
+MW248665.1	C33	Malaysia	Other	cucumber	2017.0	2738	low
+MW248663.1	C9	Malaysia	Other	cucumber	2017.0	2739	medium
+MW248661.1	C9	Malaysia	Other	wax gourd	2017.0	2737	low
+MW248659.1	C33	Malaysia	Other	cucumber	2017.0	2737	low
+MW248657.1	C9	Malaysia	Other	wax gourd	2017.0	2739	low
+MW248655.1	C9	Malaysia	Other	squash	2017.0	2738	low
+MW248653.1	C66	Malaysia	Other	bitter gourd	2017.0	2739	low
+MW248651.1	C34	Malaysia	Other	cucumber	2017.0	2738	medium
+MW248649.1	C34	Malaysia	Other	ridge gourd	2017.0	2739	medium
+MW248647.1	C34	Malaysia	Other	ridge gourd	2017.0	2738	medium
+MW248645.1	C67	Malaysia	Other	cucumber	2017.0	2737	medium
+MW248643.1	C25	Malaysia	Other	wax gourd	2016.0	2738	medium
+MW248641.1	C25	Malaysia	Other	cucumber	2016.0	2738	medium
+MW248639.1	C25	Malaysia	Other	ridge gourd	2016.0	2737	medium
+MT592861.1	C49	India	Other	Duranta erecta	2020.0	2736	high
+MT592860.1	C49	India	Other	Duranta erecta	2020.0	2736	high
+MT592858.1	C68	India	Other	Duranta erecta	2020.0	2736	high
+MW538662.1	C5	India	Tomato	tomato	2019.0	2740	high
+MW538661.1	C17	India	Other	ridge gourd	2019.0	2739	low
+MN630294.1	C20	Cambodia	Other	bottle gourd	2010.0	2738	low
+MN630293.1	C20	Cambodia	Other	bottle gourd	2010.0	2739	low
+MN630292.1	C20	Cambodia	Other	ribbed gourd	2010.0	2739	low
+MN630291.1	C20	Cambodia	Other	ribbed gourd	2010.0	2739	low
+MN630289.1	C20	Cambodia	Other	ribbed gourd	2010.0	2739	low
+MN630287.1	C21	Cambodia	Other	ridge gourd	2010.0	2736	medium
+MN630286.1	C21	Cambodia	Other	ridge gourd	2010.0	2737	medium
+MN630282.1	C21	Cambodia	Other	ridge gourd	2010.0	2737	medium
+MN630281.1	C21	Cambodia	Other	ridge gourd	2010.0	2737	medium
+MN630280.1	C21	Cambodia	Other	ridge gourd	2010.0	2734	medium
+MN630279.1	C21	Cambodia	Other	ridge gourd	2010.0	2737	medium
+MW429271.1	C17	India	Tomato	Solanum lycopersicum	2019.0	2739	medium
+MW219700.1	C16	India	Tomato	Solanum lycopersicum		2739	medium
+MW426870.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426869.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426868.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426867.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426866.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426865.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426864.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426863.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426862.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426861.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426860.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426859.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426858.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426857.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426856.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426855.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426854.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426853.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426852.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426851.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426850.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426849.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426848.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426847.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426846.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426845.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426844.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426843.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426842.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426841.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426840.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426839.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426838.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426837.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426836.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426835.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426834.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426833.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426832.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426831.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426830.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426829.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426828.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426827.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426826.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426825.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426824.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426823.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426822.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426821.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426820.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426819.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426818.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426817.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426816.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426815.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426814.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426813.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426812.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426811.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426810.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426809.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426808.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426807.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426806.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426805.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426804.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426803.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426802.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426801.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426800.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426799.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426798.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426797.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426796.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426795.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426794.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426793.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426792.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426791.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426790.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426789.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426788.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426787.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426786.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426785.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426784.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426783.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426782.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426781.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426780.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426779.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426778.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426777.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426776.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426775.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426774.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426773.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426772.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426771.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426770.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426769.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426768.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426767.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426766.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426765.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426764.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426763.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426762.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426761.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426760.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426759.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426758.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426757.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426756.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426755.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426754.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426753.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426752.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426751.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426750.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426749.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426748.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426747.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426746.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426745.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426744.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426743.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426742.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426741.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426740.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426739.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426738.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426737.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426736.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426735.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426734.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426733.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426732.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426731.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426730.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426729.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426728.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426727.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426726.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426725.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426724.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426723.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426722.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426721.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426720.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426719.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426718.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426717.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426716.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426715.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426714.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426713.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426712.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426711.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426710.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426709.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426708.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426707.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426706.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426705.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426704.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426703.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426702.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426701.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426700.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426699.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426698.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426697.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426696.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426695.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426694.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426693.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426692.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426691.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426690.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426689.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426688.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426687.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426686.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426685.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426684.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426683.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426682.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426681.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426680.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426679.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426678.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426677.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426676.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426675.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426674.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426673.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426672.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426671.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426670.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426669.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426668.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426667.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426666.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426665.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426664.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426663.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426662.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426661.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426660.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426659.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426658.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426657.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426656.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426655.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426654.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426653.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426652.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426651.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426650.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426649.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426648.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426647.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426646.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426645.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426644.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426643.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426642.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426641.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426640.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426639.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426638.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426637.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426636.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426635.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426634.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426633.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426632.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426631.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426630.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426629.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426628.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426627.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426626.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426625.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426624.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426623.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426622.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426621.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426620.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426619.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426618.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426617.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426616.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426615.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426614.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426613.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426612.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426611.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426610.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426609.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426608.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426607.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426606.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426605.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426604.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426603.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426602.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426601.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426600.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426599.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426598.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426597.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426596.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426595.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426594.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426593.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426592.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426591.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426590.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426589.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426588.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426587.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426586.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426585.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426584.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426583.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426582.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426581.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426580.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426579.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426578.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426577.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426576.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426575.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426574.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426573.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426572.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426571.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426570.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426569.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426568.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426567.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426566.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426565.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426564.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426563.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426562.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426561.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426560.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426559.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426558.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426557.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426556.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MW426555.1	C1	Pakistan	Tomato	Solanum lycopersicum (tomato)	2019.0	2739	high
+MT085663.1	C38	Pakistan	Other	Catharanthus roseus	2018.0	2739	high
+LC511775.1	C9	Indonesia	Cucumber/melon	Cucumis sativus	2012.0	2739	medium
+MN934064.1	C13	Pakistan	Tomato	Solanum lycopersicum	2019.0	2740	low
+MN934063.1	C13	Pakistan	Tomato	Solanum lycopersicum	2019.0	2738	low
+MN494100.1	C41	Bangladesh	Bean	Country Bean	2018.0	2739	medium
+MT316390.1	C9	India	Tomato	Solanum lycopersicum	2019.0	2739	medium
+MT316389.1	C35	India	Tomato	Solanum lycopersicum	2019.0	2739	low
+MT316388.1	C19	India	Tomato	Solanum lycopersicum	2019.0	2757	medium
+MT161674.1	C5	Bangladesh	Papaya	papaya	2016.0	2740	high
+MH520664.1	C19	Pakistan	Other	Benincasa fistulosa	2012.0	2757	medium
+MK240306.1	C35	Pakistan	Tomato	Solanum lycopersicum	2015.0	2739	low
+MK883715.1	C40	Thailand	Cucumber/melon	Cucumis sativus		2738	medium
+MH577017.1	C18	India	Tomato	tomato	2016.0	2740	medium
+MH577016.1	C69	India	Tomato	tomato	2016.0	2719	low
+MH577015.1	C4	India	Tomato	tomato	2016.0	2739	high
+MH577013.1	C16	India	Tomato	tomato	2016.0	2739	medium
+MH577012.1	C16	India	Tomato	tomato	2016.0	2739	low
+MH328255.1	C70	Laos	Cucurbit	Momordica charantia	2015.0	2739	low
+MK395548.1	C22	India	Other	Crossandra infundibuliformis	2015.0	2742	low
+MK336424.1	C71	India	Other	chayote	2017.0	2739	low
+MH816959.1	C8	India	Other	Chrysanthemum	2018.0	2737	low
+MH475911.1	C4	India	Cucurbit	Sponge gourd (Luffa aegyptiaca)	2015.0	2739	high
+LC335722.1	C42	Indonesia	Cucumber/melon	Cucumis melo	2015.0	2740	medium
+LC431619.1	C72	Indonesia	Cucurbit	Luffa sp.	2017.0	2739	medium
+MG758145.1	C8	India	Other	Chrysanthemum sp.	2017.0	2737	low
+KY780213.1	C73	India	Other	spiny gourd	2015.0	2740	low
+KY860898.1	C22	India	Cucurbit	Momordica charantia	2016.0	2708	low
+MH511991.1	C36	Seychelles	Tomato	Solanum lycopersicum	2017.0	2740	high
+NC_004611.1	C2	Missing	Other	Lycopersicon esculentum		2739	high
+MG686553.1	C74	India	Other	Calyptocarpus vialis		2740	low
+MG649330.2	C5	India	Tomato	Solanum lycopersicum L.	2015.0	2740	high
+KY780210.1	C37	India	Other	carrot	2015.0	2740	low
+KY780209.1	C37	India	Other	carrot	2015.0	2739	low
+KY780205.1	C46	India	Other	cucumber	2015.0	2740	low
+KY780202.1	C75	India	Other	ivy gourd	2015.0	2739	medium
+KY780199.1	C17	India	Other	snake gourd	2015.0	2739	medium
+MF807949.1	C31	India	Tomato	Solanum lycopersicum (tomato)	2017.0	2740	high
+KM383744.1	C10	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2006.0	2739	low
+KM383743.1	C5	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2010.0	2740	high
+KM383742.1	C5	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2010.0	2740	high
+KM383741.1	C5	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2010.0	2740	high
+KM383740.1	C10	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2006.0	2739	low
+KM383739.1	C5	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2006.0	2740	high
+KM383738.1	C10	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2006.0	2739	low
+KM383737.1	C10	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2006.0	2739	low
+KM383736.1	C10	Bangladesh	Tomato	Solanum lycopersicum L. (tomato)	2009.0	2739	low
+LN886524.1	C23	Pakistan	Tomato	Solanum lycopersicum	2015.0	2739	high
+LN886522.1	C23	Pakistan	Tomato	Solanum lycopersicum	2015.0	2739	high
+LN886523.1	C23	Pakistan	Tomato	Solanum lycopersicum	2015.0	2743	high
+LN887902.1	C23	Pakistan	Tomato	Solanum lycopersicum	2015.0	2739	high
+LN887908.1	C1	Pakistan	Tomato	Solanum lycopersicum	2015.0	2738	medium
+LN887905.1	C1	Pakistan	Tomato	Solanum lycopersicum	2015.0	2740	medium
+KY933709.1	C50	Pakistan	Cucurbit	Luffa cylindrica	2015.0	2740	medium
+KY933708.1	C50	Pakistan	Cucurbit	Luffa cylindrica	2015.0	2740	medium
+LN878118.1	C23	Pakistan	Tomato	Solanum lycopersicum	2015.0	2739	high
+KX951455.1	C17	India	Potato	potato	2014.0	2739	low
+KX467567.1	C76	India	Other	Sechium edule	2016.0	2741	medium
+LN849710.1	C35	Pakistan	Other	Lens culinaris	2012.0	2738	low
+KX710158.1	C6	Pakistan	Other	Calotropis procera	2015.0	2621	high
+LN845964.1	C13	Pakistan	Other	weed	2013.0	2740	low
+KX827602.1	C77	Pakistan	Soybean	Glycine max	2015.0	2734	low
+KX827599.1	C78	Pakistan	Soybean	Glycine max	2015.0	2739	low
+KP793719.1	C3	Iran	Cucumber/melon	Cucumis melo (melon)	2012.0	2740	high
+LN908936.1	C3	Pakistan	Potato	Solanum tuberosum	2011.0	2740	high
+LN908935.1	C3	Pakistan	Potato	Solanum tuberosum	2011.0	2740	high
+KU992383.1	C7	Thailand	Cucumber/melon	Cucumis sativus	2012.0	2738	medium
+LN845962.1	C13	Pakistan	Cotton	Gossypium hirsutum	2013.0	2738	low
+KU196750.1	C4	India	Other	Chilli	2009.0	2739	high
+LT556082.1	C15	Missing	Missing			2739	medium
+LT556081.1	C15	Missing	Missing			2739	medium
+LT556076.1	C15	Missing	Missing			2739	medium
+LT556074.1	C15	Missing	Missing			2739	medium
+LT556071.1	C24	Missing	Missing			2740	high
+LT556070.1	C15	Missing	Missing			2739	medium
+KC513822.1	C4	India	Other	Papaver somniferum (poppy)	2012.0	2739	high
+KT948072.1	C4	Pakistan	Cucurbit	Cucurbita pepo	2012.0	2739	high
+KT426907.1	C26	India	Other	ridge gourd	2013.0	2739	medium
+KT426906.1	C8	India	Other	ridge gourd	2013.0	2739	medium
+KT426905.1	C8	India	Other	ridge gourd	2013.0	2739	medium
+KT426904.1	C26	India	Other	ridge gourd	2013.0	2739	low
+KT426903.1	C8	India	Other	ridge gourd	2013.0	2739	medium
+KP235542.1	C18	India	Other	chilli	2009.0	2740	low
+KP235541.1	C18	India	Other	chilli	2008.0	2740	low
+KP235540.1	C18	India	Other	chilli	2009.0	2740	low
+KP868764.1	C22	India	Other	bitter gourd	2014.0	2742	low
+KP641677.1	C3	Iran	Tomato	tomato	2014.0	2740	high
+KP641675.1	C3	Iran	Other	cucumber	2014.0	2739	high
+KP641673.1	C3	Iran	Other	melon	2014.0	2740	high
+KP178729.1	C79	India	Tomato	tomato	2009.0	2739	low
+KP178728.1	C11	India	Tomato	tomato	2008.0	2740	low
+KP178727.1	C80	India	Tomato	tomato	2009.0	2740	medium
+KP195262.1	C17	India	Tomato	tomato	2011.0	2739	medium
+KP195259.1	C11	India	Tomato	tomato	2008.0	2740	low
+DI370200.1	C24	Missing	Missing			2740	high
+DI370196.1	C11	Missing	Missing			2740	low
+DI370192.1	C2	Missing	Missing			2739	low
+DI370188.1	C3	Missing	Missing			2740	high
+DI370184.1	C5	Missing	Missing			2740	high
+DI370180.1	C10	Missing	Missing			2746	low
+DI370176.1	C12	Missing	Missing			2739	low
+DI370197.1	C3	Missing	Missing			2739	high
+DI370193.1	C14	Missing	Missing			2739	medium
+DI370189.1	C3	Missing	Missing			2740	high
+DI370185.1	C6	Missing	Missing			2738	high
+DI370181.1	C13	Missing	Missing			2740	low
+DI370177.1	C7	Missing	Missing			2739	medium
+DI370202.1	C27	Missing	Missing			2740	low
+DI370198.1	C3	Missing	Missing			2740	high
+DI370194.1	C14	Missing	Missing			2740	low
+DI370190.1	C5	Missing	Missing			2738	high
+DI370186.1	C6	Missing	Missing			2739	high
+DI370182.1	C28	Missing	Missing			2739	low
+DI370178.1	C7	Missing	Missing			2739	medium
+DI370175.1	C4	Missing	Missing			2739	high
+DI370179.1	C7	Missing	Missing			2739	medium
+DI370183.1	C2	Missing	Missing			2740	low
+DI370187.1	C29	Missing	Missing			2739	medium
+DI370191.1	C4	Missing	Missing			2684	medium
+DI370195.1	C2	Missing	Missing			2739	low
+DI370203.1	C12	Missing	Missing			2740	high
+HG932559.1	C36	India	Tomato	Tomato		2739	high
+KF515617.1	C16	India	Tomato	tomato	2012.0	2739	low
+KF515616.1	C16	India	Tomato	tomato	2012.0	2739	low
+KJ778694.1	C11	Iran	Pepper	pepper	2013.0	2741	low
+KJ778692.1	C11	Iran	Eggplant	eggplant	2013.0	2741	low
+KJ000564.1	C51	India	Tomato	tomato	2013.0	2740	low
+KF571461.1	C51	India	Tomato	tomato	2009.0	2740	low
+KF551590.1	C81	India	Tomato	tomato	2011.0	2741	low
+KF551589.1	C37	India	Tomato	tomato	2011.0	2739	low
+KF551587.1	C36	India	Tomato	tomato	2009.0	2740	high
+KF551582.1	C82	India	Tomato	tomato	2009.0	2741	medium
+KF551580.1	C83	India	Tomato	tomato	2009.0	2740	medium
+KF551577.1	C84	India	Tomato	tomato	2011.0	2739	low
+KF551576.1	C85	India	Tomato	tomato	2011.0	2739	medium
+KF537780.1	C31	India	Tomato	tomato	2011.0	2740	high
+KC874509.1	C3	India	Potato	potato	2010.0	2740	high
+KC874508.1	C3	India	Potato	potato	2010.0	2740	high
+KC874507.1	C3	India	Potato	potato	2011.0	2739	high
+KC874506.1	C3	India	Potato	potato	2011.0	2740	high
+KC874505.1	C3	India	Potato	potato	2011.0	2740	high
+KC874504.1	C3	India	Potato	potato	2010.0	2740	high
+KC874503.1	C3	India	Potato	potato	2010.0	2740	high
+KC874502.1	C3	India	Potato	potato	2010.0	2739	high
+KC914896.1	C19	Pakistan	Other	Chenopodium album	2012.0	2760	medium
+HG316125.1	C45	Pakistan	Other	Rumex dentatus	2013.0	2735	medium
+KF002409.1	C86	Pakistan	Other	Parthenium hysterophorus	2013.0	2743	low
+KC960492.1	C2	Pakistan	Other	Convolvulus arvensis	2013.0	2728	medium
+KC545812.1	C4	India	Cucumber/melon	Cucumis sativus	2012.0	2739	medium
+HW047024.1	C12	Missing	Missing			2740	high
+HW047023.1	C27	Missing	Missing			2740	low
+HW047021.1	C24	Missing	Missing			2740	high
+HW047019.1	C3	Missing	Missing			2740	high
+HW047018.1	C3	Missing	Missing			2739	high
+HW047017.1	C11	Missing	Missing			2740	low
+HW047016.1	C2	Missing	Missing			2739	low
+HW047015.1	C14	Missing	Missing			2740	low
+HW047014.1	C14	Missing	Missing			2739	medium
+HW047013.1	C2	Missing	Missing			2739	low
+HW047012.1	C4	Missing	Missing			2684	medium
+HW047011.1	C5	Missing	Missing			2738	high
+HW047010.1	C3	Missing	Missing			2740	high
+HW047009.1	C3	Missing	Missing			2740	high
+HW047008.1	C29	Missing	Missing			2739	medium
+HW047007.1	C6	Missing	Missing			2739	high
+HW047006.1	C6	Missing	Missing			2738	high
+HW047005.1	C5	Missing	Missing			2740	high
+HW047004.1	C2	Missing	Missing			2740	low
+HW047003.1	C28	Missing	Missing			2739	low
+HW047002.1	C13	Missing	Missing			2740	low
+HW047001.1	C10	Missing	Missing			2746	low
+HW047000.1	C7	Missing	Missing			2739	medium
+HW046999.1	C7	Missing	Missing			2739	medium
+HW046998.1	C7	Missing	Missing			2739	medium
+HW046997.1	C12	Missing	Missing			2739	low
+HW046996.1	C4	Missing	Missing			2739	high
+HW046995.1	C2	Missing	Missing			2739	high
+HW046994.1	C2	Missing	Missing			2739	high
+HQ658479.1	C12	Missing	Missing			2740	high
+GU112088.1	C52	India	Okra	Abelmoschus esculentus (okra)	2006.0	2742	low
+GU112086.1	C39	India	Okra	Abelmoschus esculentus (okra)	2006.0	2742	low
+GU112084.1	C52	India	Okra	Abelmoschus esculentus cultivar Arka Anamika (okra)	2005.0	2743	low
+GU112082.1	C87	India	Okra	Abelmoschus esculentus cultivar US7109 (okra)	2004.0	2740	low
+HM007120.1	C18	India	Other	chilli	2008.0	2740	low
+HM007113.1	C4	India	Other	chilli	2009.0	2739	high
+JN809814.1	C88	Thailand	Other	Sauropus androgynus	2010.0	2739	medium
+JN208136.1	C6	India	Other	Benincasa hispida (ash gourd)	2011.0	2738	high
+JN129254.1	C2	India	Other	pumpkin	2006.0	2740	medium
+AB613825.1	C20	Indonesia	Cucumber/melon	Cucumis sativus	2008.0	2739	low
+FN435310.1	C2	Pakistan	Tomato	Solanum lycopersicum		2739	high
+FN435309.1	C53	Pakistan	Tomato	Solanum lycopersicum		2736	medium
+HQ264185.1	C11	India	Eggplant	eggplant (brinjal)	2009.0	2741	low
+AM947506.1	C53	Missing	Missing			2736	medium
+HM989845.1	C4	India	Cucurbit	Luffa acutangula	2010.0	2739	high
+HQ141673.1	C16	India	Tomato	tomato	2008.0	2739	medium
+HI647368.1	C12	Missing	Missing			2740	high
+HI647367.1	C27	Missing	Missing			2740	low
+HI647365.1	C24	Missing	Missing			2740	high
+HI647363.1	C3	Missing	Missing			2740	high
+HI647362.1	C3	Missing	Missing			2739	high
+HI647361.1	C11	Missing	Missing			2740	low
+HI647360.1	C2	Missing	Missing			2739	low
+HI647359.1	C14	Missing	Missing			2740	low
+HI647358.1	C14	Missing	Missing			2739	medium
+HI647357.1	C2	Missing	Missing			2739	low
+HI647356.1	C4	Missing	Missing			2684	medium
+HI647355.1	C5	Missing	Missing			2738	high
+HI647354.1	C3	Missing	Missing			2740	high
+HI647353.1	C3	Missing	Missing			2740	high
+HI647352.1	C29	Missing	Missing			2739	medium
+HI647351.1	C6	Missing	Missing			2739	high
+HI647350.1	C6	Missing	Missing			2738	high
+HI647349.1	C5	Missing	Missing			2740	high
+HI647348.1	C2	Missing	Missing			2740	low
+HI647347.1	C28	Missing	Missing			2739	low
+HI647346.1	C13	Missing	Missing			2740	low
+HI647345.1	C10	Missing	Missing			2746	low
+HI647344.1	C7	Missing	Missing			2739	medium
+HI647343.1	C7	Missing	Missing			2739	medium
+HI647342.1	C7	Missing	Missing			2739	medium
+HI647341.1	C12	Missing	Missing			2739	low
+HI647340.1	C4	Missing	Missing			2739	high
+HI647339.1	C2	Missing	Missing			2739	high
+HI647338.1	C2	Missing	Missing			2739	high
+HM345979.1	C2	India	Tomato	tomato	2008.0	2739	medium
+HM159454.1	C2	India	Tomato	Solanum lycopersicum		2739	high
+U15015.2	C2	Missing	Other	Lycopersicon esculentum		2739	high
+U15016.1	C4	Missing	Other	Lycopersicon esculentum		2739	high
+GU180095.1	C7	Taiwan	Cucumber/melon	Cucumis melo var. makuwa cv. Silver Light (oriental melon)	2007.0	2739	low
+EF035482.2	C11	India	Okra	okra cultivar Parbhani Kranthi		2740	low
+EF043231.1	C3	India	Potato	potato	2005.0	2740	high
+AF102276.1	C10	Missing	Missing			2746	low
+GQ865546.1	C89	India	Tomato	tomato; variety Pusa Ruby	2009.0	2740	low
+AM849548.1	C4	Pakistan	Solanum spp.	Solanum nigrum	2004.0	2739	medium
+AM747291.1	C19	Pakistan	Other	Bitter Gourd	2005.0	2742	medium
+EF043230.1	C3	India	Potato	potato	2005.0	2739	high
+AY428769.1	C5	India	Missing			2738	high
+DQ116885.1	C14	Pakistan	Missing			2740	low
+DQ116883.1	C14	Pakistan	Missing			2739	medium
+DQ116880.1	C2	Pakistan	Missing			2739	low
+DQ169056.1	C2	India	Tomato	tomato		2739	low
+AB368447.1	C7	Thailand	Missing			2739	medium
+AB368448.1	C7	Thailand	Missing			2739	medium
+AB330079.1	C7	Thailand	Missing			2739	medium
+AM258977.1	C2	Pakistan	Tomato	Lycopersicon esculentum (tomato)	2004.0	2739	medium
+FJ468356.1	C16	India	Tomato	tomato	2008.0	2739	medium
+EF620534.1	C27	Pakistan	Missing			2740	low
+EU309045.1	C12	India	Other	chilli		2740	high
+AM850115.1	C3	India	Missing		2006.0	2740	high
+AM286434.1	C6	India	Other	pumpkin		2739	high
+AM286433.1	C6	India	Other	pumpkin		2738	high
+EF068246.1	C24	Missing	Tomato	tomato		2740	high
+AF448059.2	C28	Pakistan	Tomato	tomato plant with leaf curl symptoms		2739	low
+AF448058.2	C13	Pakistan	Tomato	tomato plant with leaf curl symptoms		2740	low
+AJ620187.1	C2	Pakistan	Solanum spp.	Solanum nigrum:leaf		2740	low
+AY286316.1	C3	India	Missing			2740	high
+AM292302.1	C29	Pakistan	Cucurbit	Luffa cylindrica	2005.0	2739	medium
+AJ875157.1	C5	Bangladesh	Tomato	tomato		2740	high
+AY939926.1	C4	India	Cucurbit	Luffa cylindrica		2684	medium
+Y16421.1	C12	Missing	Missing			2739	low
